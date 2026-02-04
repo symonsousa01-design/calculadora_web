@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de IMC Pro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="calculadora imc.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="calculadoraimc.json">
+</head>
+<body>
+
+<div class="container py-5">
+    <div class="card shadow p-4 mx-auto">
+        <h3 class="text-center mb-3">Calculadora de IMC Pro</h3>
+
+        <!-- Inputs -->
+        <label>Peso (kg)</label>
+        <input type="number" class="form-control mb-2" id="peso" step="0.1" placeholder="Ex: 70">
+        <label>Altura (m)</label>
+        <input type="number" class="form-control mb-2" id="altura" step="0.01" placeholder="Ex: 1.75">
+
+        <!-- Botões -->
+        <div class="d-flex justify-content-between mt-3">
+            <button class="btn btn-primary" onclick="calcularIMC()">Calcular</button>
+            <button class="btn btn-secondary" onclick="limparCampos()">Limpar</button>
+            <button class="btn btn-dark" id="toggleTema">🌙 Tema</button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="alert mt-3" id="resultado">Informe peso e altura</div>
+
+        <!-- Histórico -->
+        <h5 class="mt-4">Histórico de IMC</h5>
+        <ul class="list-group" id="historico"></ul>
+
+        <!-- Gráfico -->
+        <canvas id="graficoIMC" class="mt-4"></canvas>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="calculadora de imc.js"></script>
+</body>
+</html>
